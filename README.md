@@ -511,6 +511,7 @@
 | [0007-reverse-integer](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0007-reverse-integer/) | Medium |
 | [0013-roman-to-integer](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0013-roman-to-integer/) | Easy |
 | [0067-add-binary](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0067-add-binary/) | Easy |
+| [0319-bulb-switcher](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0836-rectangle-overlap/) | Easy |
@@ -788,4 +789,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/QuocBuu/leetcode_daily_question/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/QuocBuu/leetcode_daily_question/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
