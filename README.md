@@ -143,6 +143,7 @@
 | [3903-smallest-stable-index-i](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3904-smallest-stable-index-ii/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -331,6 +332,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/QuocBuu/leetcode_daily_question/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
